@@ -1,17 +1,26 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Impressum – SnakePro</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Impressum | OuazzaniApps</title>
+
+  <meta name="description"
+        content="Impressum von OuazzaniApps – Software und App-Entwicklung aus Gaimersheim.">
+
+  <meta name="theme-color" content="#15334b">
+
   <style>
+
     :root {
-      --bg: #050505;
-      --card: #171717;
-      --text: #f5f5f5;
-      --muted: #cfcfcf;
-      --accent: #19f0c1;
-      --border: rgba(255,255,255,0.06);
+      --navy: #15334b;
+      --teal: #007f86;
+      --light: #f3f7f8;
+      --white: #ffffff;
+      --text: #263746;
+      --muted: #62717e;
+      --border: #dce5e8;
     }
 
     * {
@@ -21,141 +30,294 @@
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
+      background: var(--light);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.7;
     }
 
-    .wrap {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 40px 20px 60px;
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 0 24px;
     }
 
-    .header {
-      text-align: center;
-      padding: 20px 0 30px;
+    header {
+      background: var(--white);
+      border-bottom: 3px solid var(--teal);
+      padding: 24px 0;
     }
 
-    .brand {
-      font-size: 2.2rem;
-      font-weight: 700;
-      margin-bottom: 8px;
+    .logo {
+      font-size: 32px;
+      font-weight: bold;
+      color: var(--navy);
+      letter-spacing: -1px;
     }
 
-    .subtitle {
+    .logo span {
+      color: var(--teal);
+    }
+
+    .logo-subtitle {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
       color: var(--muted);
-      font-size: 1rem;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #10283c, #20546a);
+      color: white;
+      text-align: center;
+      padding: 45px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin: 0;
+    }
+
+    .hero p {
+      margin-bottom: 0;
+      color: #dce9ef;
+    }
+
+    main {
+      padding: 40px 0 60px;
     }
 
     .card {
-      background: var(--card);
+      background: white;
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 32px 28px;
-      margin-top: 24px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-    }
-
-    h1 {
-      margin-top: 0;
-      margin-bottom: 20px;
-      text-align: center;
-      font-size: 2rem;
+      border-radius: 10px;
+      padding: 35px;
+      box-shadow: 0 4px 15px rgba(21, 51, 75, 0.05);
     }
 
     h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.2rem;
-      color: var(--text);
+      color: var(--navy);
+      font-size: 21px;
+      margin-top: 30px;
+      margin-bottom: 12px;
+    }
+
+    h2:first-child {
+      margin-top: 0;
     }
 
     p {
-      margin: 0 0 14px;
-      color: var(--muted);
-    }
-
-    .contact {
-      color: var(--text);
+      margin: 0 0 16px;
     }
 
     a {
-      color: var(--accent);
+      color: var(--teal);
       text-decoration: none;
-      font-weight: 600;
+      overflow-wrap: anywhere;
     }
 
     a:hover {
       text-decoration: underline;
     }
 
-    .footer-links {
-      margin-top: 28px;
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      justify-content: center;
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 30px 0;
     }
 
-    .note {
-      margin-top: 20px;
-      font-size: 0.95rem;
-      color: var(--muted);
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      background: var(--teal);
+      color: white;
+      border-radius: 6px;
+      font-weight: bold;
     }
+
+    .button:hover {
+      background: #00656b;
+      text-decoration: none;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      margin-top: 30px;
+    }
+
+    footer {
+      background: #0c2233;
+      color: #b6c5cf;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #8ce2df;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    @media (max-width: 650px) {
+
+      header {
+        text-align: center;
+      }
+
+      .card {
+        padding: 24px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .footer-links {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+    }
+
   </style>
 </head>
+
 <body>
-  <div class="wrap">
-    <div class="header">
-      <div class="brand">SnakePro</div>
-      <div class="subtitle">Meine Android Apps</div>
+
+  <header>
+    <div class="container">
+
+      <a href="index.html">
+        <div class="logo">Ouazzani<span>Apps</span></div>
+
+        <div class="logo-subtitle">
+          SOFTWARE &amp; APP-ENTWICKLUNG
+        </div>
+      </a>
+
     </div>
+  </header>
 
-    <div class="card">
-      <h1>Impressum</h1>
+  <div class="hero">
 
-      <h2>Angaben gemäß § 5 DDG</h2>
-      <p class="contact">
-        Michael Ouazzani-Chahdi<br>
-        Altvaterstraße 23<br>
-        85080 Gaimersheim<br>
-        Deutschland
-      </p>
+    <h1>Impressum</h1>
 
-      <h2>Kontakt</h2>
-      <p class="contact">
-        E-Mail:
-        <a href="mailto:ouazzaniapps@gmail.com">ouazzaniapps@gmail.com</a>
-      </p>
+    <p>Rechtliche Informationen zum Anbieter</p>
 
-      <h2>Verantwortlich für den Inhalt</h2>
-      <p class="contact">
-        Michael Ouazzani-Chahdi<br>
-        Altvaterstraße 23<br>
-        85080 Gaimersheim<br>
-        Deutschland
-      </p>
+  </div>
 
-      <h2>Hinweis zu den Apps</h2>
-      <p>
-        Diese Website dient der Präsentation und Verlinkung meiner Android-Apps,
-        insbesondere „SnakePro“ und „SnakePro Free“, die über den Google Play Store verfügbar sind.
-      </p>
+  <main>
 
-      <h2>Hinweis zu Werbung</h2>
-      <p>
-        In der kostenlosen App-Version können Werbeanzeigen über Google AdMob eingebunden sein.
-        Weitere Informationen hierzu findest du in der Datenschutzerklärung.
-      </p>
+    <div class="container">
 
-      <div class="footer-links">
-        <a href="index.html">← Zur Startseite</a>
-        <a href="https://mikeoiscool.github.io/snakepro-privacy/">Datenschutzerklärung</a>
+      <div class="card">
+
+        <h2>Angaben gemäß § 5 DDG</h2>
+
+        <p>
+          <strong>OuazzaniApps</strong><br>
+          Software &amp; App-Entwicklung<br>
+          Inhaber: Michael Mohammed Larbi Ouazzani-Chahdi<br>
+          Altvaterstraße 23<br>
+          85080 Gaimersheim<br>
+          Deutschland
+        </p>
+
+        <h2>Kontakt</h2>
+
+        <p>
+          Telefon:
+          <a href="tel:+491799095175">
+            +49 179 9095175
+          </a>
+          <br>
+
+          E-Mail:
+          <a href="mailto:ouazzaniapps@gmail.com">
+            ouazzaniapps@gmail.com
+          </a>
+          <br>
+
+          Website:
+          <a href="https://mikeoiscool.github.io/">
+            mikeoiscool.github.io
+          </a>
+        </p>
+
+        <h2>Unternehmensform</h2>
+
+        <p>
+          Einzelunternehmen
+        </p>
+
+        <!--
+          Umsatzsteuer-Identifikationsnummer nach Erteilung
+          durch das Bundeszentralamt für Steuern ergänzen.
+        -->
+
+        <h2>Verbraucherstreitbeilegung</h2>
+
+        <p>
+          Ich bin weder verpflichtet noch bereit,
+          an Streitbeilegungsverfahren vor einer
+          Verbraucherschlichtungsstelle teilzunehmen.
+        </p>
+
+        <h2>Urheberrecht</h2>
+
+        <p>
+          Die vom Betreiber dieser Website erstellten Inhalte
+          und Werke unterliegen dem deutschen Urheberrecht.
+          Inhalte und Werke Dritter sind entsprechend ihren
+          jeweiligen Nutzungs- und Lizenzbedingungen zu beachten.
+          Die gesetzlichen Schranken des Urheberrechts
+          bleiben unberührt.
+        </p>
+
+        <hr class="divider">
+
+        <div class="footer-links">
+
+          <a class="button" href="index.html">
+            ← Zur Startseite
+          </a>
+
+          <a href="datenschutz.html">
+            Datenschutzerklärung
+          </a>
+
+        </div>
+
       </div>
 
-      
     </div>
-  </div>
+
+  </main>
+
+  <footer>
+
+    <strong>OuazzaniApps</strong><br>
+
+    Software &amp; App-Entwicklung<br>
+
+    Gaimersheim, Deutschland
+
+    <p>
+      © <span id="year">2026</span> OuazzaniApps –
+      Alle Rechte vorbehalten.
+    </p>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
 </body>
 </html>
