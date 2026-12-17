@@ -2,98 +2,730 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <title>OuazzaniApps</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="80" font-size="80">☀️</text></svg>'>
-  
+  <title>OuazzaniApps | Software & App-Entwicklung</title>
+
+  <meta name="description"
+        content="OuazzaniApps – individuelle Softwareentwicklung,
+        Android- und iOS-Apps, Webanwendungen und IT-Beratung
+        aus Gaimersheim.">
+
+  <meta name="theme-color" content="#15334b">
+
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="%2315334b"/><text x="50" y="69" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="52" fill="%23ffffff">OA</text></svg>'>
+
   <style>
+
+    :root {
+      --navy: #15334b;
+      --teal: #007f86;
+      --light: #f3f7f8;
+      --white: #ffffff;
+      --text: #263746;
+      --muted: #62717e;
+      --border: #dce5e8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background: #111;
-      color: white;
-      padding: 40px;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
     }
 
     a {
-      color: #00ffcc;
+      color: var(--teal);
       text-decoration: none;
-      font-size: 18px;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+
+    header {
+      background: var(--white);
+      border-bottom: 3px solid var(--teal);
+    }
+
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-top: 24px;
+      padding-bottom: 24px;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: bold;
+      color: var(--navy);
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--teal);
+    }
+
+    .logo-subtitle {
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    nav a {
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: bold;
+    }
+
+    /* Startbereich */
+
+    .hero {
+      background: linear-gradient(135deg, #10283c, #20546a);
+      color: white;
+      text-align: center;
+      padding: 95px 20px;
+    }
+
+    .hero-label {
+      color: #8ce2df;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.2;
+      margin: 20px 0;
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: 0 auto 30px;
+      color: #dce9ef;
+      font-size: 19px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 25px;
+      background: var(--teal);
+      color: white;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .button:hover {
+      background: #00656b;
+      text-decoration: none;
+    }
+
+    /* Allgemeine Bereiche */
+
+    section {
+      padding: 65px 0;
+      scroll-margin-top: 20px;
+    }
+
+    .section-title {
+      color: var(--navy);
+      text-align: center;
+      font-size: 32px;
+      margin: 0 0 12px;
+    }
+
+    .section-description {
+      max-width: 750px;
+      margin: 0 auto 35px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .white-section {
+      background: white;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit, minmax(250px, 1fr)
+      );
+      gap: 24px;
     }
 
     .card {
-      margin: 30px auto 0;
-      padding: 20px;
-      max-width: 520px;
-      border-radius: 12px;
-      background: #1e1e1e;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+      box-shadow: 0 4px 15px rgba(21, 51, 75, 0.05);
     }
+
+    .card h3 {
+      color: var(--navy);
+      margin-top: 12px;
+    }
+
+    .icon {
+      font-size: 32px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e2f2f1;
+      color: #006970;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+
+    /* Apps */
+
+    .app-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .app-card .button {
+      margin-top: auto;
+      text-align: center;
+    }
+
+    .privacy-link {
+      display: block;
+      text-align: center;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    /* Über mich */
+
+    .about {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .about h2 {
+      color: var(--navy);
+      font-size: 32px;
+    }
+
+    .about p {
+      font-size: 17px;
+    }
+
+    .highlight {
+      border-left: 4px solid var(--teal);
+      background: #eaf4f5;
+      padding: 22px 26px;
+      margin-top: 30px;
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* Kontakt */
+
+    .contact {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 32px;
+      margin-top: 0;
+    }
+
+    .contact p {
+      color: #dce9ef;
+    }
+
+    .contact a:not(.button) {
+      color: #8ce2df;
+    }
+
+    /* Fußzeile */
+
+    footer {
+      background: #0c2233;
+      color: #b6c5cf;
+      padding: 35px 0;
+      font-size: 14px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    footer a {
+      color: #8ce2df;
+    }
+
+    .copyright {
+      border-top: 1px solid #344c5e;
+      margin-top: 25px;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    @media (max-width: 650px) {
+
+      .navigation {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero {
+        padding: 65px 20px;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+
+      .footer-content {
+        flex-direction: column;
+      }
+    }
+
   </style>
 </head>
+
 <body>
 
-  <h1>OuazzaniApps</h1>
-  <p>Android Apps und kleine Spiele</p>
+  <!-- Navigation -->
 
-  <div class="card">
-  <h2>Felix Quest ist jetzt online! 🎮</h2>
-  <p>
-    Felix Quest ist ab sofort <strong>kostenlos</strong> und <strong>ohne Werbung</strong> im Google Play Store erhältlich!
-    Erlebe Kämpfe, erfülle Quests und verbessere deinen Helden
-    mit Waffen und Rüstungen.
-  </p>
+  <header>
+    <div class="container navigation">
 
-  <p>
-    Vielen Dank an alle, die beim Testen mitgeholfen
-    und Feedback gegeben haben! 😊
-  </p>
+      <div>
+        <div class="logo">Ouazzani<span>Apps</span></div>
+        <div class="logo-subtitle">
+          SOFTWARE & APP-ENTWICKLUNG
+        </div>
+      </div>
 
-  <p>
-    <a href="https://play.google.com/store/apps/details?id=com.ouazzaniapps.felixquest"
-       target="_blank" rel="noopener noreferrer">
-      ➜ Felix Quest kostenlos bei Google Play herunterladen
-    </a>
-  </p>
+      <nav aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#apps">Meine Apps</a>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
 
-  <p>
-    <a href="felix-quest-privacy.html">
-      ➜ Datenschutzerklärung für Felix Quest
-    </a>
-  </p>
-</div>
+    </div>
+  </header>
 
-  <div class="card">
-    <h2>SnakePro Premium</h2>
+  <!-- Startseite -->
+
+  <div class="hero">
+
+    <div class="hero-label">
+      Individuell · Kreativ · Zuverlässig
+    </div>
+
+    <h1>Von der Idee zur eigenen App.</h1>
+
     <p>
-      Keine Werbung<br>
-      Volle Performance<br>
-      Unterstütze die Entwicklung
+      Individuelle Software und mobile Anwendungen
+      für Android und iOS – entwickelt mit Leidenschaft,
+      technischem Verständnis und einem Blick für
+      praxisnahe Lösungen.
     </p>
-    <a href="https://play.google.com/store/apps/details?id=com.mikeo.snakepro">
-      ➜ Jetzt Premium holen
+
+    <a class="button" href="#kontakt">
+      Projekt anfragen
     </a>
+
   </div>
 
-  <div class="card">
-    <h2>SnakePro Free</h2>
-    <p>Klassisches Snake mit neuen Features</p>
-    <a href="https://play.google.com/store/apps/details?id=com.mikeo.snakeprofree">
-      ➜ Im Play Store öffnen
-    </a>
-  </div>
+  <!-- Dienstleistungen -->
 
-  <div class="card">
-    <h2>Datenschutz SnakePro</h2>
-    <a href="https://mikeoiscool.github.io/snakepro-privacy/">
-      ➜ Datenschutzrichtlinie ansehen
-    </a>
-  </div>
+  <section id="leistungen">
 
-  <div class="card">
-    <h2>Impressum</h2>
-    <a href="impressum.html">➜ Impressum ansehen</a>
-  </div>
+    <div class="container">
+
+      <h2 class="section-title">Meine Leistungen</h2>
+
+      <p class="section-description">
+        Individuelle digitale Lösungen für Unternehmen,
+        Organisationen, Vereine und Privatpersonen.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="icon">📱</div>
+          <h3>Android-Entwicklung</h3>
+          <p>
+            Entwicklung individueller Android-Apps
+            von der ersten Idee bis zur Veröffentlichung
+            im Google Play Store.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🍎</div>
+          <h3>iOS-Entwicklung</h3>
+          <p>
+            Konzeption und Entwicklung mobiler Anwendungen
+            für iPhone und iPad einschließlich der
+            Vorbereitung zur Veröffentlichung im App Store.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="icon">💻</div>
+          <h3>Webanwendungen</h3>
+          <p>
+            Entwicklung individueller Webanwendungen
+            und digitaler Lösungen für unterschiedliche
+            Einsatzbereiche.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="icon">⚙️</div>
+          <h3>IT-Beratung und Softwarepflege</h3>
+          <p>
+            Unterstützung bei der technischen Konzeption,
+            Weiterentwicklung, Wartung und Optimierung
+            bestehender Anwendungen.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Eigene Apps -->
+
+  <section id="apps" class="white-section">
+
+    <div class="container">
+
+      <h2 class="section-title">Meine Apps und Spiele</h2>
+
+      <p class="section-description">
+        Eigene Projekte, entwickelt mit Kreativität,
+        Begeisterung und Freude am Programmieren.
+      </p>
+
+      <div class="grid">
+
+        <article class="card app-card">
+
+          <div class="icon">⚔️</div>
+
+          <h3>Felix Quest</h3>
+
+          <div>
+            <span class="badge">Kostenlos</span>
+            <span class="badge">Werbefrei</span>
+          </div>
+
+          <p>
+            Ein spannendes Rollenspiel mit Kämpfen,
+            Quests, Waffen, Rüstungen und einem
+            individuellen Fortschrittssystem.
+            Entwickle deinen Helden und entdecke
+            neue Abenteuer.
+          </p>
+
+          <a class="button"
+             href="https://play.google.com/store/apps/details?id=com.ouazzaniapps.felixquest"
+             target="_blank"
+             rel="noopener noreferrer">
+            Bei Google Play herunterladen
+          </a>
+
+          <a class="privacy-link"
+             href="felix-quest-privacy.html">
+            Datenschutzerklärung
+          </a>
+
+        </article>
+
+        <article class="card app-card">
+
+          <div class="icon">🐍</div>
+
+          <h3>SnakePro Premium</h3>
+
+          <div>
+            <span class="badge">Premium</span>
+            <span class="badge">Werbefrei</span>
+          </div>
+
+          <p>
+            Der Spieleklassiker Snake in einer modernen
+            Umsetzung mit verschiedenen Spielmodi.
+            Genieße das Spiel ohne Werbung und
+            unterstütze die weitere Entwicklung.
+          </p>
+
+          <a class="button"
+             href="https://play.google.com/store/apps/details?id=com.mikeo.snakepro"
+             target="_blank"
+             rel="noopener noreferrer">
+            Premium entdecken
+          </a>
+
+          <a class="privacy-link"
+             href="https://mikeoiscool.github.io/snakepro-privacy/">
+            Datenschutzerklärung
+          </a>
+
+        </article>
+
+        <article class="card app-card">
+
+          <div class="icon">🎮</div>
+
+          <h3>SnakePro Free</h3>
+
+          <div>
+            <span class="badge">Kostenlos</span>
+          </div>
+
+          <p>
+            Klassisches Snake mit neuen Funktionen
+            und abwechslungsreichen Spielmodi.
+            Ein zeitloser Klassiker für zwischendurch.
+          </p>
+
+          <a class="button"
+             href="https://play.google.com/store/apps/details?id=com.mikeo.snakeprofree"
+             target="_blank"
+             rel="noopener noreferrer">
+            Kostenlos herunterladen
+          </a>
+
+          <a class="privacy-link"
+             href="https://mikeoiscool.github.io/snakepro-privacy/">
+            Datenschutzerklärung
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Über mich -->
+
+  <section id="ueber-mich">
+
+    <div class="container">
+
+      <div class="about">
+
+        <h2>Über mich</h2>
+
+        <h3>Michael Ouazzani-Chahdi</h3>
+
+        <p>
+          Gründer und Entwickler von OuazzaniApps
+        </p>
+
+        <p>
+          Seit über drei Jahren beschäftige ich mich
+          in meiner Freizeit intensiv und mit großer
+          Leidenschaft mit der Programmierung und
+          Softwareentwicklung.
+        </p>
+
+        <p>
+          Was zunächst als persönliches Interesse
+          begann, entwickelte sich schnell zu einer
+          Begeisterung für die Umsetzung eigener Ideen,
+          mobiler Anwendungen und digitaler Lösungen.
+        </p>
+
+        <p>
+          Als Wirtschaftsingenieur mit langjähriger
+          beruflicher Erfahrung im technischen Bereich
+          verbinde ich technisches Verständnis,
+          strukturiertes Arbeiten und lösungsorientiertes
+          Denken mit meiner Leidenschaft für die
+          Softwareentwicklung.
+        </p>
+
+        <p>
+          Am 12. Dezember 2026 habe ich OuazzaniApps
+          gegründet, um meine Leidenschaft auch
+          beruflich zu nutzen und individuelle
+          Softwarelösungen für Kunden zu entwickeln.
+        </p>
+
+        <p>
+          Mein Ziel ist es, aus kreativen Ideen
+          zuverlässige, benutzerfreundliche und
+          praxisorientierte Anwendungen entstehen
+          zu lassen.
+        </p>
+
+        <div class="highlight">
+
+          <strong>Ein besonderes Dankeschön ❤️</strong>
+
+          <p>
+            Ein besonderer Dank gilt meinem Sohn Felix,
+            der mich mit seinen kreativen Ideen,
+            Verbesserungsvorschlägen und seiner
+            Begeisterung für Spiele immer wieder
+            inspiriert.
+          </p>
+
+          <p>
+            Einige meiner Spiele wären ohne seine
+            Ideen sicherlich nicht entstanden.
+          </p>
+
+          <strong>Danke, Felix! 😊</strong>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Kontakt -->
+
+  <section id="kontakt" class="contact">
+
+    <div class="container">
+
+      <h2>Gemeinsam Ihre Idee verwirklichen</h2>
+
+      <p>
+        Sie haben eine Idee für eine App oder benötigen
+        eine individuelle Softwarelösung?
+      </p>
+
+      <p>
+        Gerne bespreche ich mit Ihnen die Möglichkeiten
+        einer gemeinsamen Umsetzung.
+      </p>
+
+      <a class="button"
+         href="mailto:ouazzaniapps@gmail.com">
+        Jetzt Kontakt aufnehmen
+      </a>
+
+      <p>
+        E-Mail:
+        <a href="mailto:ouazzaniapps@gmail.com">
+          ouazzaniapps@gmail.com
+        </a>
+        <br>
+        Telefon:
+        <a href="tel:+491799095175">
+          +49 179 9095175
+        </a>
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- Fußzeile -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-content">
+
+        <div>
+          <strong>OuazzaniApps</strong><br>
+          Software & App-Entwicklung<br>
+          Michael Ouazzani-Chahdi<br>
+          Altvaterstraße 23<br>
+          85080 Gaimersheim<br>
+          Deutschland
+        </div>
+
+        <div>
+          <strong>Kontakt</strong><br>
+          <a href="mailto:ouazzaniapps@gmail.com">
+            ouazzaniapps@gmail.com
+          </a><br>
+          <a href="tel:+491799095175">
+            +49 179 9095175
+          </a>
+        </div>
+
+        <div>
+          <strong>Rechtliche Informationen</strong><br>
+          <a href="impressum.html">Impressum</a><br>
+          <a href="datenschutz.html">Datenschutz</a>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        © <span id="year">2026</span> OuazzaniApps –
+        Alle Rechte vorbehalten.<br>
+        Entwickelt mit Leidenschaft in Gaimersheim.
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
 
 </body>
 </html>
